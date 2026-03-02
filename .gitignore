@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Local AiDex databases (for testing)
+.codegraph/
+.aidex/
+
+# Generated HTML documentation
+*.html
+
+# Test/sample projects
+SampleLangProjects/
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Token/credential files
+.mcpregistry_*
+
+# Windows nul artifact
+nul
+
+# Code review (local only)
+CODE-REVIEW.md
+
+# Internal documents (not for public)
+docs/posts/
+FUTURE.md
+CODEGRAPH-SPEC.html
+MCP-API-REFERENCE.html
+.claude/PROJEKT-EINSTIEG.md
+
+# Internal scripts
+aidex-init-all.bat
+aidex-scan.bat
+npm-publish.bat
+server.json
